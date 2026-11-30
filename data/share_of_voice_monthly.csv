@@ -3959,183 +3959,183 @@ month,source,topic_group,topic,label,items,total_items,share_pct,points,points_s
 2026-10-01,hn,techniques,diffusion_lms,Diffusion language models,3,30840,0.01,7,0.001,31
 2026-10-01,hn,techniques,long_context,Long context,2,30840,0.006,2,0.0,31
 2026-10-01,hn,techniques,synthetic_data,Synthetic data,0,30840,0.0,0,0.0,31
-2026-11-01,hf_models,overall,ai_any,Any AI mention,30481,82825,36.802,22507,43.05,24
-2026-11-01,hf_models,techniques,fine_tuning,Fine-tuning (incl. LoRA),25775,82825,31.12,16254,31.09,24
-2026-11-01,hf_models,labs,qwen,Qwen,18351,82825,22.156,11352,21.713,24
-2026-11-01,hf_models,infrastructure,quantization,Quantization,17615,82825,21.268,28614,54.731,24
-2026-11-01,hf_models,infrastructure,local_on_device,Local and on-device AI,12399,82825,14.97,16800,32.134,24
-2026-11-01,hf_models,techniques,multimodal,Multimodal and vision-language,6714,82825,8.106,21263,40.671,24
-2026-11-01,hf_models,applications,voice_audio,Voice speech and audio,5966,82825,7.203,6747,12.905,24
-2026-11-01,hf_models,techniques,rl_post_training,Reinforcement learning and preference tuning,4556,82825,5.501,2673,5.113,24
-2026-11-01,hf_models,applications,robotics,Robotics and embodied AI,4220,82825,5.095,433,0.828,24
-2026-11-01,hf_models,labs,meta_llama,Meta Llama,4035,82825,4.872,498,0.953,24
-2026-11-01,hf_models,techniques,moe,Mixture-of-experts models,2768,82825,3.342,15964,30.535,24
-2026-11-01,hf_models,labs,google_gemini,Google Gemini and Gemma,2619,82825,3.162,1032,1.974,24
-2026-11-01,hf_models,infrastructure,inference_serving,Inference and serving,2491,82825,3.008,2246,4.296,24
-2026-11-01,hf_models,applications,agents,AI agents,2363,82825,2.853,5260,10.061,24
-2026-11-01,hf_models,applications,image_generation,Image generation,2260,82825,2.729,3826,7.318,24
-2026-11-01,hf_models,techniques,reasoning,Reasoning and test-time compute,2167,82825,2.616,3438,6.576,24
-2026-11-01,hf_models,techniques,distillation,Distillation,1645,82825,1.986,1456,2.785,24
-2026-11-01,hf_models,techniques,embeddings_vector_search,Embeddings and vector search,1599,82825,1.931,493,0.943,24
-2026-11-01,hf_models,infrastructure,gpus_nvidia,GPUs and Nvidia,1584,82825,1.912,1883,3.602,24
-2026-11-01,hf_models,labs,other_china_labs,Kimi GLM and MiniMax,1076,82825,1.299,6844,13.091,24
-2026-11-01,hf_models,infrastructure,speculative_decoding,Speculative decoding (faster inference),1006,82825,1.215,1299,2.485,24
-2026-11-01,hf_models,infrastructure,fp4,FP4 low-precision compute,960,82825,1.159,1988,3.803,24
-2026-11-01,hf_models,techniques,evals_benchmarks,Evals and benchmarks,959,82825,1.158,10454,19.996,24
-2026-11-01,hf_models,applications,medical_ai,Medical AI,844,82825,1.019,206,0.394,24
-2026-11-01,hf_models,labs,deepseek,DeepSeek,794,82825,0.959,970,1.855,24
-2026-11-01,hf_models,techniques,safety_security,AI safety and security,774,82825,0.935,1051,2.01,24
-2026-11-01,hf_models,labs,openai,OpenAI,651,82825,0.786,74,0.142,24
-2026-11-01,hf_models,applications,video_generation,Video generation,642,82825,0.775,2218,4.242,24
-2026-11-01,hf_models,applications,rag,Retrieval-augmented generation (RAG),514,82825,0.621,74,0.142,24
-2026-11-01,hf_models,infrastructure,ai_chips,AI chips and accelerators,505,82825,0.61,47,0.09,24
-2026-11-01,hf_models,labs,mistral,Mistral,487,82825,0.588,84,0.161,24
-2026-11-01,hf_models,techniques,interpretability,Interpretability,486,82825,0.587,92,0.176,24
-2026-11-01,hf_models,applications,coding_assistants,AI coding tools,402,82825,0.485,383,0.733,24
-2026-11-01,hf_models,applications,world_models,World models,384,82825,0.464,206,0.394,24
-2026-11-01,hf_models,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",373,82825,0.45,440,0.842,24
-2026-11-01,hf_models,techniques,long_context,Long context,363,82825,0.438,685,1.31,24
-2026-11-01,hf_models,applications,ai_for_science,AI for science,327,82825,0.395,55,0.105,24
-2026-11-01,hf_models,words,term_assistant,Word: assistant,214,82825,0.258,71,0.136,24
-2026-11-01,hf_models,techniques,synthetic_data,Synthetic data,206,82825,0.249,33,0.063,24
-2026-11-01,hf_models,applications,computer_use,Computer and browser use,192,82825,0.232,387,0.74,24
-2026-11-01,hf_models,labs,anthropic_claude,Anthropic and Claude,180,82825,0.217,126,0.241,24
-2026-11-01,hf_models,applications,mcp,Model Context Protocol (MCP),137,82825,0.165,24,0.046,24
-2026-11-01,hf_models,techniques,hallucination,Hallucination,98,82825,0.118,25,0.048,24
-2026-11-01,hf_models,market,jobs_work,Jobs and work,87,82825,0.105,9,0.017,24
-2026-11-01,hf_models,infrastructure,kv_cache,Prompt caching (KV cache),84,82825,0.101,29,0.055,24
-2026-11-01,hf_models,market,agi,AGI and superintelligence,83,82825,0.1,456,0.872,24
-2026-11-01,hf_models,market,regulation_policy,Regulation and policy,76,82825,0.092,4,0.008,24
-2026-11-01,hf_models,applications,autonomous_driving,Autonomous driving,64,82825,0.077,20,0.038,24
-2026-11-01,hf_models,applications,chatbots,Chatbots and assistants,63,82825,0.076,97,0.186,24
-2026-11-01,hf_models,techniques,diffusion_lms,Diffusion language models,33,82825,0.04,48,0.092,24
-2026-11-01,hf_models,words,term_open_weights,Word: open weights,24,82825,0.029,24,0.046,24
-2026-11-01,hf_models,words,term_open_source_ai,Word: open source (AI context),22,82825,0.027,2,0.004,24
-2026-11-01,hf_models,market,funding_bubble,Funding valuations and bubble talk,22,82825,0.027,1,0.002,24
-2026-11-01,hf_models,techniques,prompt_context_engineering,Prompt and context engineering,17,82825,0.021,10,0.019,24
-2026-11-01,hf_models,labs,xai_grok,xAI and Grok,16,82825,0.019,3,0.006,24
-2026-11-01,hf_models,words,term_serving,Word: serving,16,82825,0.019,5,0.01,24
-2026-11-01,hf_models,applications,ai_search,AI search and answer engines,13,82825,0.016,87,0.166,24
-2026-11-01,hf_models,infrastructure,semiconductors,Semiconductors and fabs,13,82825,0.016,6,0.011,24
-2026-11-01,hf_models,infrastructure,data_centers,Data centers and power,1,82825,0.001,0,0.0,24
-2026-11-01,hf_models,market,copyright_licensing,Copyright and data rights,0,82825,0.0,0,0.0,24
-2026-11-01,hf_papers,overall,ai_any,Any AI mention,394,668,58.982,7402,58.334,24
-2026-11-01,hf_papers,techniques,evals_benchmarks,Evals and benchmarks,306,668,45.808,5974,47.08,24
-2026-11-01,hf_papers,applications,agents,AI agents,243,668,36.377,5999,47.277,24
-2026-11-01,hf_papers,techniques,multimodal,Multimodal and vision-language,141,668,21.108,3143,24.769,24
-2026-11-01,hf_papers,techniques,reasoning,Reasoning and test-time compute,130,668,19.461,3139,24.738,24
-2026-11-01,hf_papers,infrastructure,inference_serving,Inference and serving,121,668,18.114,2308,18.189,24
-2026-11-01,hf_papers,techniques,fine_tuning,Fine-tuning (incl. LoRA),102,668,15.269,1829,14.414,24
-2026-11-01,hf_papers,labs,qwen,Qwen,94,668,14.072,1405,11.073,24
-2026-11-01,hf_papers,applications,robotics,Robotics and embodied AI,91,668,13.623,2741,21.601,24
-2026-11-01,hf_papers,techniques,rl_post_training,Reinforcement learning and preference tuning,86,668,12.874,1936,15.257,24
-2026-11-01,hf_papers,techniques,distillation,Distillation,75,668,11.228,1662,13.098,24
-2026-11-01,hf_papers,infrastructure,gpus_nvidia,GPUs and Nvidia,60,668,8.982,1347,10.615,24
-2026-11-01,hf_papers,applications,video_generation,Video generation,52,668,7.784,1473,11.608,24
-2026-11-01,hf_papers,applications,coding_assistants,AI coding tools,50,668,7.485,1013,7.983,24
-2026-11-01,hf_papers,words,term_open_source_ai,Word: open source (AI context),39,668,5.838,925,7.29,24
-2026-11-01,hf_papers,techniques,embeddings_vector_search,Embeddings and vector search,37,668,5.539,503,3.964,24
-2026-11-01,hf_papers,applications,world_models,World models,35,668,5.24,796,6.273,24
-2026-11-01,hf_papers,words,term_open_weights,Word: open weights,30,668,4.491,328,2.585,24
-2026-11-01,hf_papers,labs,anthropic_claude,Anthropic and Claude,28,668,4.192,547,4.311,24
-2026-11-01,hf_papers,infrastructure,quantization,Quantization,26,668,3.892,335,2.64,24
-2026-11-01,hf_papers,techniques,moe,Mixture-of-experts models,26,668,3.892,692,5.454,24
-2026-11-01,hf_papers,techniques,long_context,Long context,24,668,3.593,590,4.65,24
-2026-11-01,hf_papers,applications,image_generation,Image generation,24,668,3.593,599,4.721,24
-2026-11-01,hf_papers,labs,google_gemini,Google Gemini and Gemma,24,668,3.593,321,2.53,24
-2026-11-01,hf_papers,applications,voice_audio,Voice speech and audio,23,668,3.443,343,2.703,24
-2026-11-01,hf_papers,words,term_serving,Word: serving,21,668,3.144,416,3.278,24
-2026-11-01,hf_papers,applications,medical_ai,Medical AI,17,668,2.545,311,2.451,24
-2026-11-01,hf_papers,techniques,interpretability,Interpretability,17,668,2.545,214,1.687,24
-2026-11-01,hf_papers,infrastructure,kv_cache,Prompt caching (KV cache),16,668,2.395,317,2.498,24
-2026-11-01,hf_papers,infrastructure,speculative_decoding,Speculative decoding (faster inference),15,668,2.246,432,3.405,24
-2026-11-01,hf_papers,labs,other_china_labs,Kimi GLM and MiniMax,15,668,2.246,336,2.648,24
-2026-11-01,hf_papers,applications,ai_for_science,AI for science,15,668,2.246,270,2.128,24
-2026-11-01,hf_papers,labs,openai,OpenAI,14,668,2.096,116,0.914,24
-2026-11-01,hf_papers,labs,deepseek,DeepSeek,13,668,1.946,271,2.136,24
-2026-11-01,hf_papers,techniques,prompt_context_engineering,Prompt and context engineering,13,668,1.946,281,2.215,24
-2026-11-01,hf_papers,techniques,safety_security,AI safety and security,12,668,1.796,249,1.962,24
-2026-11-01,hf_papers,infrastructure,local_on_device,Local and on-device AI,12,668,1.796,116,0.914,24
-2026-11-01,hf_papers,applications,computer_use,Computer and browser use,11,668,1.647,225,1.773,24
-2026-11-01,hf_papers,applications,rag,Retrieval-augmented generation (RAG),11,668,1.647,87,0.686,24
-2026-11-01,hf_papers,words,term_assistant,Word: assistant,10,668,1.497,143,1.127,24
-2026-11-01,hf_papers,labs,meta_llama,Meta Llama,9,668,1.347,138,1.088,24
-2026-11-01,hf_papers,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",9,668,1.347,287,2.262,24
-2026-11-01,hf_papers,infrastructure,fp4,FP4 low-precision compute,8,668,1.198,111,0.875,24
-2026-11-01,hf_papers,techniques,hallucination,Hallucination,7,668,1.048,67,0.528,24
-2026-11-01,hf_papers,market,regulation_policy,Regulation and policy,6,668,0.898,129,1.017,24
-2026-11-01,hf_papers,infrastructure,ai_chips,AI chips and accelerators,6,668,0.898,218,1.718,24
-2026-11-01,hf_papers,market,agi,AGI and superintelligence,5,668,0.749,180,1.419,24
-2026-11-01,hf_papers,market,jobs_work,Jobs and work,5,668,0.749,142,1.119,24
-2026-11-01,hf_papers,techniques,diffusion_lms,Diffusion language models,4,668,0.599,78,0.615,24
-2026-11-01,hf_papers,applications,mcp,Model Context Protocol (MCP),4,668,0.599,53,0.418,24
-2026-11-01,hf_papers,applications,ai_search,AI search and answer engines,4,668,0.599,130,1.025,24
-2026-11-01,hf_papers,applications,autonomous_driving,Autonomous driving,4,668,0.599,133,1.048,24
-2026-11-01,hf_papers,techniques,synthetic_data,Synthetic data,4,668,0.599,113,0.891,24
-2026-11-01,hf_papers,market,funding_bubble,Funding valuations and bubble talk,3,668,0.449,9,0.071,24
-2026-11-01,hf_papers,infrastructure,data_centers,Data centers and power,3,668,0.449,63,0.496,24
-2026-11-01,hf_papers,labs,mistral,Mistral,3,668,0.449,25,0.197,24
-2026-11-01,hf_papers,infrastructure,semiconductors,Semiconductors and fabs,2,668,0.299,19,0.15,24
-2026-11-01,hf_papers,labs,xai_grok,xAI and Grok,1,668,0.15,5,0.039,24
-2026-11-01,hf_papers,applications,chatbots,Chatbots and assistants,1,668,0.15,12,0.095,24
-2026-11-01,hf_papers,market,copyright_licensing,Copyright and data rights,1,668,0.15,5,0.039,24
-2026-11-01,hn,overall,ai_any,Any AI mention,4747,24525,19.356,86596,18.242,24
-2026-11-01,hn,labs,anthropic_claude,Anthropic and Claude,772,24525,3.148,20033,4.22,24
-2026-11-01,hn,applications,agents,AI agents,653,24525,2.663,7028,1.481,24
-2026-11-01,hn,applications,coding_assistants,AI coding tools,575,24525,2.345,10746,2.264,24
-2026-11-01,hn,infrastructure,gpus_nvidia,GPUs and Nvidia,514,24525,2.096,20320,4.281,24
-2026-11-01,hn,labs,openai,OpenAI,242,24525,0.987,3555,0.749,24
-2026-11-01,hn,applications,mcp,Model Context Protocol (MCP),204,24525,0.832,1162,0.245,24
-2026-11-01,hn,infrastructure,data_centers,Data centers and power,193,24525,0.787,2709,0.571,24
-2026-11-01,hn,market,funding_bubble,Funding valuations and bubble talk,148,24525,0.603,4892,1.031,24
-2026-11-01,hn,infrastructure,local_on_device,Local and on-device AI,122,24525,0.497,2273,0.479,24
-2026-11-01,hn,labs,google_gemini,Google Gemini and Gemma,120,24525,0.489,6398,1.348,24
-2026-11-01,hn,words,term_open_source_ai,Word: open source (AI context),111,24525,0.453,1879,0.396,24
-2026-11-01,hn,market,jobs_work,Jobs and work,78,24525,0.318,1091,0.23,24
-2026-11-01,hn,labs,qwen,Qwen,68,24525,0.277,7164,1.509,24
-2026-11-01,hn,infrastructure,ai_chips,AI chips and accelerators,56,24525,0.228,824,0.174,24
-2026-11-01,hn,labs,deepseek,DeepSeek,55,24525,0.224,1009,0.213,24
-2026-11-01,hn,applications,chatbots,Chatbots and assistants,53,24525,0.216,182,0.038,24
-2026-11-01,hn,techniques,evals_benchmarks,Evals and benchmarks,53,24525,0.216,223,0.047,24
-2026-11-01,hn,infrastructure,inference_serving,Inference and serving,53,24525,0.216,271,0.057,24
-2026-11-01,hn,market,copyright_licensing,Copyright and data rights,47,24525,0.192,362,0.076,24
-2026-11-01,hn,market,agi,AGI and superintelligence,44,24525,0.179,419,0.088,24
-2026-11-01,hn,words,term_open_weights,Word: open weights,44,24525,0.179,533,0.112,24
-2026-11-01,hn,techniques,safety_security,AI safety and security,43,24525,0.175,210,0.044,24
-2026-11-01,hn,applications,autonomous_driving,Autonomous driving,38,24525,0.155,306,0.064,24
-2026-11-01,hn,words,term_assistant,Word: assistant,36,24525,0.147,205,0.043,24
-2026-11-01,hn,infrastructure,semiconductors,Semiconductors and fabs,33,24525,0.135,263,0.055,24
-2026-11-01,hn,labs,xai_grok,xAI and Grok,33,24525,0.135,172,0.036,24
-2026-11-01,hn,applications,ai_search,AI search and answer engines,32,24525,0.13,970,0.204,24
-2026-11-01,hn,techniques,rl_post_training,Reinforcement learning and preference tuning,30,24525,0.122,268,0.056,24
-2026-11-01,hn,applications,voice_audio,Voice speech and audio,29,24525,0.118,62,0.013,24
-2026-11-01,hn,labs,other_china_labs,Kimi GLM and MiniMax,29,24525,0.118,2197,0.463,24
-2026-11-01,hn,applications,robotics,Robotics and embodied AI,26,24525,0.106,284,0.06,24
-2026-11-01,hn,market,regulation_policy,Regulation and policy,23,24525,0.094,1275,0.269,24
-2026-11-01,hn,applications,computer_use,Computer and browser use,18,24525,0.073,100,0.021,24
-2026-11-01,hn,applications,world_models,World models,17,24525,0.069,334,0.07,24
-2026-11-01,hn,applications,rag,Retrieval-augmented generation (RAG),16,24525,0.065,272,0.057,24
-2026-11-01,hn,applications,video_generation,Video generation,14,24525,0.057,31,0.007,24
-2026-11-01,hn,techniques,moe,Mixture-of-experts models,13,24525,0.053,101,0.021,24
-2026-11-01,hn,infrastructure,kv_cache,Prompt caching (KV cache),13,24525,0.053,27,0.006,24
-2026-11-01,hn,labs,mistral,Mistral,12,24525,0.049,56,0.012,24
-2026-11-01,hn,applications,medical_ai,Medical AI,10,24525,0.041,21,0.004,24
-2026-11-01,hn,applications,ai_for_science,AI for science,8,24525,0.033,612,0.129,24
-2026-11-01,hn,techniques,hallucination,Hallucination,8,24525,0.033,33,0.007,24
-2026-11-01,hn,applications,image_generation,Image generation,8,24525,0.033,302,0.064,24
-2026-11-01,hn,techniques,fine_tuning,Fine-tuning (incl. LoRA),7,24525,0.029,47,0.01,24
-2026-11-01,hn,techniques,reasoning,Reasoning and test-time compute,7,24525,0.029,18,0.004,24
-2026-11-01,hn,techniques,embeddings_vector_search,Embeddings and vector search,6,24525,0.024,284,0.06,24
-2026-11-01,hn,infrastructure,quantization,Quantization,5,24525,0.02,266,0.056,24
-2026-11-01,hn,words,term_serving,Word: serving,4,24525,0.016,7,0.001,24
-2026-11-01,hn,techniques,long_context,Long context,4,24525,0.016,4,0.001,24
-2026-11-01,hn,techniques,multimodal,Multimodal and vision-language,4,24525,0.016,8,0.002,24
-2026-11-01,hn,techniques,prompt_context_engineering,Prompt and context engineering,4,24525,0.016,19,0.004,24
-2026-11-01,hn,labs,meta_llama,Meta Llama,4,24525,0.016,491,0.103,24
-2026-11-01,hn,techniques,distillation,Distillation,3,24525,0.012,393,0.083,24
-2026-11-01,hn,techniques,diffusion_lms,Diffusion language models,3,24525,0.012,22,0.005,24
-2026-11-01,hn,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",3,24525,0.012,84,0.018,24
-2026-11-01,hn,techniques,interpretability,Interpretability,3,24525,0.012,3,0.001,24
-2026-11-01,hn,infrastructure,fp4,FP4 low-precision compute,3,24525,0.012,60,0.013,24
-2026-11-01,hn,infrastructure,speculative_decoding,Speculative decoding (faster inference),2,24525,0.008,15,0.003,24
-2026-11-01,hn,techniques,synthetic_data,Synthetic data,1,24525,0.004,2,0.0,24
+2026-11-01,hf_models,overall,ai_any,Any AI mention,37535,100851,37.218,27469,40.755,29
+2026-11-01,hf_models,techniques,fine_tuning,Fine-tuning (incl. LoRA),31836,100851,31.567,20021,29.704,29
+2026-11-01,hf_models,labs,qwen,Qwen,22793,100851,22.601,13656,20.261,29
+2026-11-01,hf_models,infrastructure,quantization,Quantization,21578,100851,21.396,37998,56.376,29
+2026-11-01,hf_models,infrastructure,local_on_device,Local and on-device AI,15482,100851,15.351,21715,32.218,29
+2026-11-01,hf_models,techniques,multimodal,Multimodal and vision-language,8422,100851,8.351,26245,38.939,29
+2026-11-01,hf_models,applications,voice_audio,Voice speech and audio,7083,100851,7.023,7367,10.93,29
+2026-11-01,hf_models,techniques,rl_post_training,Reinforcement learning and preference tuning,5465,100851,5.419,2849,4.227,29
+2026-11-01,hf_models,applications,robotics,Robotics and embodied AI,5044,100851,5.001,494,0.733,29
+2026-11-01,hf_models,labs,meta_llama,Meta Llama,4673,100851,4.634,561,0.832,29
+2026-11-01,hf_models,techniques,moe,Mixture-of-experts models,3523,100851,3.493,22031,32.686,29
+2026-11-01,hf_models,labs,google_gemini,Google Gemini and Gemma,3415,100851,3.386,1441,2.138,29
+2026-11-01,hf_models,infrastructure,inference_serving,Inference and serving,3131,100851,3.105,2775,4.117,29
+2026-11-01,hf_models,applications,agents,AI agents,2935,100851,2.91,7113,10.553,29
+2026-11-01,hf_models,applications,image_generation,Image generation,2818,100851,2.794,5364,7.958,29
+2026-11-01,hf_models,techniques,reasoning,Reasoning and test-time compute,2586,100851,2.564,6618,9.819,29
+2026-11-01,hf_models,techniques,embeddings_vector_search,Embeddings and vector search,2048,100851,2.031,614,0.911,29
+2026-11-01,hf_models,techniques,distillation,Distillation,2032,100851,2.015,1701,2.524,29
+2026-11-01,hf_models,infrastructure,gpus_nvidia,GPUs and Nvidia,1903,100851,1.887,2994,4.442,29
+2026-11-01,hf_models,labs,other_china_labs,Kimi GLM and MiniMax,1301,100851,1.29,8028,11.911,29
+2026-11-01,hf_models,infrastructure,speculative_decoding,Speculative decoding (faster inference),1246,100851,1.235,2834,4.205,29
+2026-11-01,hf_models,infrastructure,fp4,FP4 low-precision compute,1177,100851,1.167,2822,4.187,29
+2026-11-01,hf_models,techniques,evals_benchmarks,Evals and benchmarks,1105,100851,1.096,12065,17.9,29
+2026-11-01,hf_models,applications,medical_ai,Medical AI,995,100851,0.987,292,0.433,29
+2026-11-01,hf_models,techniques,safety_security,AI safety and security,903,100851,0.895,1144,1.697,29
+2026-11-01,hf_models,labs,deepseek,DeepSeek,901,100851,0.893,1040,1.543,29
+2026-11-01,hf_models,labs,openai,OpenAI,808,100851,0.801,94,0.139,29
+2026-11-01,hf_models,applications,video_generation,Video generation,738,100851,0.732,2881,4.274,29
+2026-11-01,hf_models,applications,rag,Retrieval-augmented generation (RAG),666,100851,0.66,115,0.171,29
+2026-11-01,hf_models,labs,mistral,Mistral,636,100851,0.631,120,0.178,29
+2026-11-01,hf_models,techniques,interpretability,Interpretability,631,100851,0.626,110,0.163,29
+2026-11-01,hf_models,infrastructure,ai_chips,AI chips and accelerators,593,100851,0.588,65,0.096,29
+2026-11-01,hf_models,techniques,long_context,Long context,477,100851,0.473,1236,1.834,29
+2026-11-01,hf_models,applications,coding_assistants,AI coding tools,473,100851,0.469,508,0.754,29
+2026-11-01,hf_models,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",442,100851,0.438,1513,2.245,29
+2026-11-01,hf_models,applications,world_models,World models,429,100851,0.425,226,0.335,29
+2026-11-01,hf_models,applications,ai_for_science,AI for science,365,100851,0.362,58,0.086,29
+2026-11-01,hf_models,words,term_assistant,Word: assistant,259,100851,0.257,99,0.147,29
+2026-11-01,hf_models,techniques,synthetic_data,Synthetic data,239,100851,0.237,35,0.052,29
+2026-11-01,hf_models,applications,computer_use,Computer and browser use,224,100851,0.222,401,0.595,29
+2026-11-01,hf_models,applications,autonomous_driving,Autonomous driving,203,100851,0.201,27,0.04,29
+2026-11-01,hf_models,labs,anthropic_claude,Anthropic and Claude,197,100851,0.195,134,0.199,29
+2026-11-01,hf_models,applications,mcp,Model Context Protocol (MCP),174,100851,0.173,30,0.045,29
+2026-11-01,hf_models,market,jobs_work,Jobs and work,129,100851,0.128,22,0.033,29
+2026-11-01,hf_models,techniques,hallucination,Hallucination,119,100851,0.118,31,0.046,29
+2026-11-01,hf_models,market,agi,AGI and superintelligence,103,100851,0.102,1880,2.789,29
+2026-11-01,hf_models,infrastructure,kv_cache,Prompt caching (KV cache),99,100851,0.098,31,0.046,29
+2026-11-01,hf_models,market,regulation_policy,Regulation and policy,86,100851,0.085,5,0.007,29
+2026-11-01,hf_models,applications,chatbots,Chatbots and assistants,77,100851,0.076,101,0.15,29
+2026-11-01,hf_models,techniques,diffusion_lms,Diffusion language models,39,100851,0.039,49,0.073,29
+2026-11-01,hf_models,words,term_open_weights,Word: open weights,35,100851,0.035,36,0.053,29
+2026-11-01,hf_models,market,funding_bubble,Funding valuations and bubble talk,25,100851,0.025,2,0.003,29
+2026-11-01,hf_models,words,term_open_source_ai,Word: open source (AI context),25,100851,0.025,5,0.007,29
+2026-11-01,hf_models,techniques,prompt_context_engineering,Prompt and context engineering,19,100851,0.019,12,0.018,29
+2026-11-01,hf_models,labs,xai_grok,xAI and Grok,17,100851,0.017,3,0.004,29
+2026-11-01,hf_models,words,term_serving,Word: serving,17,100851,0.017,5,0.007,29
+2026-11-01,hf_models,infrastructure,semiconductors,Semiconductors and fabs,17,100851,0.017,51,0.076,29
+2026-11-01,hf_models,applications,ai_search,AI search and answer engines,13,100851,0.013,89,0.132,29
+2026-11-01,hf_models,infrastructure,data_centers,Data centers and power,1,100851,0.001,0,0.0,29
+2026-11-01,hf_models,market,copyright_licensing,Copyright and data rights,0,100851,0.0,0,0.0,29
+2026-11-01,hf_papers,overall,ai_any,Any AI mention,455,790,57.595,8651,56.613,29
+2026-11-01,hf_papers,techniques,evals_benchmarks,Evals and benchmarks,364,790,46.076,7092,46.411,29
+2026-11-01,hf_papers,applications,agents,AI agents,295,790,37.342,7185,47.019,29
+2026-11-01,hf_papers,techniques,multimodal,Multimodal and vision-language,173,790,21.899,3795,24.835,29
+2026-11-01,hf_papers,techniques,reasoning,Reasoning and test-time compute,153,790,19.367,3774,24.697,29
+2026-11-01,hf_papers,infrastructure,inference_serving,Inference and serving,146,790,18.481,2801,18.33,29
+2026-11-01,hf_papers,techniques,fine_tuning,Fine-tuning (incl. LoRA),129,790,16.329,2291,14.992,29
+2026-11-01,hf_papers,applications,robotics,Robotics and embodied AI,111,790,14.051,3050,19.959,29
+2026-11-01,hf_papers,techniques,rl_post_training,Reinforcement learning and preference tuning,106,790,13.418,2348,15.365,29
+2026-11-01,hf_papers,labs,qwen,Qwen,104,790,13.165,1676,10.968,29
+2026-11-01,hf_papers,techniques,distillation,Distillation,93,790,11.772,1930,12.63,29
+2026-11-01,hf_papers,applications,coding_assistants,AI coding tools,71,790,8.987,1464,9.581,29
+2026-11-01,hf_papers,infrastructure,gpus_nvidia,GPUs and Nvidia,70,790,8.861,1574,10.3,29
+2026-11-01,hf_papers,applications,video_generation,Video generation,68,790,8.608,1883,12.322,29
+2026-11-01,hf_papers,words,term_open_source_ai,Word: open source (AI context),46,790,5.823,1113,7.284,29
+2026-11-01,hf_papers,techniques,embeddings_vector_search,Embeddings and vector search,41,790,5.19,623,4.077,29
+2026-11-01,hf_papers,words,term_open_weights,Word: open weights,39,790,4.937,506,3.311,29
+2026-11-01,hf_papers,applications,world_models,World models,37,790,4.684,849,5.556,29
+2026-11-01,hf_papers,labs,anthropic_claude,Anthropic and Claude,34,790,4.304,780,5.104,29
+2026-11-01,hf_papers,applications,image_generation,Image generation,30,790,3.797,789,5.163,29
+2026-11-01,hf_papers,labs,google_gemini,Google Gemini and Gemma,30,790,3.797,434,2.84,29
+2026-11-01,hf_papers,techniques,moe,Mixture-of-experts models,29,790,3.671,882,5.772,29
+2026-11-01,hf_papers,techniques,long_context,Long context,27,790,3.418,752,4.921,29
+2026-11-01,hf_papers,infrastructure,quantization,Quantization,27,790,3.418,349,2.284,29
+2026-11-01,hf_papers,labs,other_china_labs,Kimi GLM and MiniMax,24,790,3.038,538,3.521,29
+2026-11-01,hf_papers,applications,voice_audio,Voice speech and audio,24,790,3.038,347,2.271,29
+2026-11-01,hf_papers,applications,medical_ai,Medical AI,23,790,2.911,476,3.115,29
+2026-11-01,hf_papers,words,term_serving,Word: serving,21,790,2.658,436,2.853,29
+2026-11-01,hf_papers,infrastructure,kv_cache,Prompt caching (KV cache),20,790,2.532,356,2.33,29
+2026-11-01,hf_papers,techniques,safety_security,AI safety and security,20,790,2.532,348,2.277,29
+2026-11-01,hf_papers,techniques,interpretability,Interpretability,20,790,2.532,231,1.512,29
+2026-11-01,hf_papers,labs,openai,OpenAI,17,790,2.152,149,0.975,29
+2026-11-01,hf_papers,applications,computer_use,Computer and browser use,17,790,2.152,522,3.416,29
+2026-11-01,hf_papers,applications,ai_for_science,AI for science,16,790,2.025,273,1.787,29
+2026-11-01,hf_papers,infrastructure,speculative_decoding,Speculative decoding (faster inference),15,790,1.899,441,2.886,29
+2026-11-01,hf_papers,techniques,prompt_context_engineering,Prompt and context engineering,15,790,1.899,291,1.904,29
+2026-11-01,hf_papers,labs,deepseek,DeepSeek,14,790,1.772,280,1.832,29
+2026-11-01,hf_papers,infrastructure,local_on_device,Local and on-device AI,14,790,1.772,149,0.975,29
+2026-11-01,hf_papers,words,term_assistant,Word: assistant,13,790,1.646,162,1.06,29
+2026-11-01,hf_papers,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",13,790,1.646,586,3.835,29
+2026-11-01,hf_papers,labs,meta_llama,Meta Llama,12,790,1.519,156,1.021,29
+2026-11-01,hf_papers,applications,rag,Retrieval-augmented generation (RAG),12,790,1.519,90,0.589,29
+2026-11-01,hf_papers,techniques,hallucination,Hallucination,9,790,1.139,110,0.72,29
+2026-11-01,hf_papers,market,regulation_policy,Regulation and policy,9,790,1.139,278,1.819,29
+2026-11-01,hf_papers,infrastructure,fp4,FP4 low-precision compute,8,790,1.013,119,0.779,29
+2026-11-01,hf_papers,applications,ai_search,AI search and answer engines,7,790,0.886,158,1.034,29
+2026-11-01,hf_papers,infrastructure,ai_chips,AI chips and accelerators,7,790,0.886,228,1.492,29
+2026-11-01,hf_papers,market,agi,AGI and superintelligence,6,790,0.759,186,1.217,29
+2026-11-01,hf_papers,market,jobs_work,Jobs and work,5,790,0.633,142,0.929,29
+2026-11-01,hf_papers,techniques,diffusion_lms,Diffusion language models,4,790,0.506,81,0.53,29
+2026-11-01,hf_papers,applications,mcp,Model Context Protocol (MCP),4,790,0.506,53,0.347,29
+2026-11-01,hf_papers,applications,autonomous_driving,Autonomous driving,4,790,0.506,133,0.87,29
+2026-11-01,hf_papers,techniques,synthetic_data,Synthetic data,4,790,0.506,113,0.739,29
+2026-11-01,hf_papers,market,funding_bubble,Funding valuations and bubble talk,3,790,0.38,9,0.059,29
+2026-11-01,hf_papers,infrastructure,data_centers,Data centers and power,3,790,0.38,63,0.412,29
+2026-11-01,hf_papers,labs,mistral,Mistral,3,790,0.38,26,0.17,29
+2026-11-01,hf_papers,infrastructure,semiconductors,Semiconductors and fabs,2,790,0.253,19,0.124,29
+2026-11-01,hf_papers,applications,chatbots,Chatbots and assistants,1,790,0.127,12,0.079,29
+2026-11-01,hf_papers,labs,xai_grok,xAI and Grok,1,790,0.127,5,0.033,29
+2026-11-01,hf_papers,market,copyright_licensing,Copyright and data rights,1,790,0.127,5,0.033,29
+2026-11-01,hn,overall,ai_any,Any AI mention,5527,28795,19.194,104336,18.417,29
+2026-11-01,hn,labs,anthropic_claude,Anthropic and Claude,881,28795,3.06,24865,4.389,29
+2026-11-01,hn,applications,agents,AI agents,770,28795,2.674,8063,1.423,29
+2026-11-01,hn,applications,coding_assistants,AI coding tools,684,28795,2.375,12411,2.191,29
+2026-11-01,hn,infrastructure,gpus_nvidia,GPUs and Nvidia,588,28795,2.042,21835,3.854,29
+2026-11-01,hn,labs,openai,OpenAI,281,28795,0.976,4607,0.813,29
+2026-11-01,hn,applications,mcp,Model Context Protocol (MCP),251,28795,0.872,1822,0.322,29
+2026-11-01,hn,infrastructure,data_centers,Data centers and power,233,28795,0.809,3087,0.545,29
+2026-11-01,hn,market,funding_bubble,Funding valuations and bubble talk,158,28795,0.549,5001,0.883,29
+2026-11-01,hn,infrastructure,local_on_device,Local and on-device AI,151,28795,0.524,3191,0.563,29
+2026-11-01,hn,labs,google_gemini,Google Gemini and Gemma,148,28795,0.514,7442,1.314,29
+2026-11-01,hn,words,term_open_source_ai,Word: open source (AI context),126,28795,0.438,1948,0.344,29
+2026-11-01,hn,market,jobs_work,Jobs and work,92,28795,0.319,1215,0.214,29
+2026-11-01,hn,labs,qwen,Qwen,77,28795,0.267,7952,1.404,29
+2026-11-01,hn,applications,chatbots,Chatbots and assistants,66,28795,0.229,677,0.12,29
+2026-11-01,hn,infrastructure,inference_serving,Inference and serving,65,28795,0.226,301,0.053,29
+2026-11-01,hn,infrastructure,ai_chips,AI chips and accelerators,63,28795,0.219,847,0.15,29
+2026-11-01,hn,labs,deepseek,DeepSeek,61,28795,0.212,1020,0.18,29
+2026-11-01,hn,techniques,evals_benchmarks,Evals and benchmarks,56,28795,0.194,229,0.04,29
+2026-11-01,hn,market,copyright_licensing,Copyright and data rights,52,28795,0.181,388,0.068,29
+2026-11-01,hn,words,term_assistant,Word: assistant,49,28795,0.17,458,0.081,29
+2026-11-01,hn,words,term_open_weights,Word: open weights,49,28795,0.17,545,0.096,29
+2026-11-01,hn,techniques,safety_security,AI safety and security,46,28795,0.16,217,0.038,29
+2026-11-01,hn,applications,autonomous_driving,Autonomous driving,46,28795,0.16,405,0.071,29
+2026-11-01,hn,market,agi,AGI and superintelligence,45,28795,0.156,421,0.074,29
+2026-11-01,hn,applications,ai_search,AI search and answer engines,41,28795,0.142,1101,0.194,29
+2026-11-01,hn,infrastructure,semiconductors,Semiconductors and fabs,38,28795,0.132,287,0.051,29
+2026-11-01,hn,labs,xai_grok,xAI and Grok,37,28795,0.128,645,0.114,29
+2026-11-01,hn,techniques,rl_post_training,Reinforcement learning and preference tuning,35,28795,0.122,286,0.05,29
+2026-11-01,hn,labs,other_china_labs,Kimi GLM and MiniMax,34,28795,0.118,2444,0.431,29
+2026-11-01,hn,market,regulation_policy,Regulation and policy,32,28795,0.111,2136,0.377,29
+2026-11-01,hn,applications,voice_audio,Voice speech and audio,31,28795,0.108,65,0.011,29
+2026-11-01,hn,applications,robotics,Robotics and embodied AI,28,28795,0.097,294,0.052,29
+2026-11-01,hn,applications,computer_use,Computer and browser use,22,28795,0.076,135,0.024,29
+2026-11-01,hn,applications,video_generation,Video generation,19,28795,0.066,66,0.012,29
+2026-11-01,hn,applications,world_models,World models,18,28795,0.063,336,0.059,29
+2026-11-01,hn,infrastructure,kv_cache,Prompt caching (KV cache),18,28795,0.063,33,0.006,29
+2026-11-01,hn,applications,rag,Retrieval-augmented generation (RAG),18,28795,0.063,277,0.049,29
+2026-11-01,hn,techniques,moe,Mixture-of-experts models,15,28795,0.052,108,0.019,29
+2026-11-01,hn,labs,mistral,Mistral,13,28795,0.045,59,0.01,29
+2026-11-01,hn,techniques,reasoning,Reasoning and test-time compute,11,28795,0.038,24,0.004,29
+2026-11-01,hn,techniques,hallucination,Hallucination,10,28795,0.035,38,0.007,29
+2026-11-01,hn,infrastructure,quantization,Quantization,10,28795,0.035,596,0.105,29
+2026-11-01,hn,applications,ai_for_science,AI for science,10,28795,0.035,657,0.116,29
+2026-11-01,hn,applications,medical_ai,Medical AI,10,28795,0.035,21,0.004,29
+2026-11-01,hn,applications,image_generation,Image generation,9,28795,0.031,307,0.054,29
+2026-11-01,hn,techniques,fine_tuning,Fine-tuning (incl. LoRA),8,28795,0.028,48,0.008,29
+2026-11-01,hn,words,term_serving,Word: serving,7,28795,0.024,148,0.026,29
+2026-11-01,hn,techniques,embeddings_vector_search,Embeddings and vector search,6,28795,0.021,284,0.05,29
+2026-11-01,hn,techniques,multimodal,Multimodal and vision-language,6,28795,0.021,10,0.002,29
+2026-11-01,hn,infrastructure,fp4,FP4 low-precision compute,5,28795,0.017,305,0.054,29
+2026-11-01,hn,techniques,distillation,Distillation,5,28795,0.017,489,0.086,29
+2026-11-01,hn,techniques,prompt_context_engineering,Prompt and context engineering,5,28795,0.017,22,0.004,29
+2026-11-01,hn,techniques,long_context,Long context,4,28795,0.014,4,0.001,29
+2026-11-01,hn,techniques,interpretability,Interpretability,4,28795,0.014,5,0.001,29
+2026-11-01,hn,labs,meta_llama,Meta Llama,4,28795,0.014,491,0.087,29
+2026-11-01,hn,infrastructure,speculative_decoding,Speculative decoding (faster inference),4,28795,0.014,17,0.003,29
+2026-11-01,hn,techniques,diffusion_lms,Diffusion language models,3,28795,0.01,22,0.004,29
+2026-11-01,hn,techniques,ssm_linear_attention,"Alternatives to transformers (Mamba, linear attention)",3,28795,0.01,84,0.015,29
+2026-11-01,hn,techniques,synthetic_data,Synthetic data,1,28795,0.003,2,0.0,29
