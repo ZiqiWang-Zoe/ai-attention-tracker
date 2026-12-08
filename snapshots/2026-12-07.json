@@ -1,0 +1,1002 @@
+{
+ "as_of": "2026-12-07",
+ "recent_days": 30,
+ "baseline_days": 90,
+ "sources": {
+  "hn": {
+   "recent_total": 30624,
+   "baseline_total": 89220,
+   "ai_share_recent": 19.142,
+   "ai_share_baseline": 20.835,
+   "rising": [
+    {
+     "topic": "gpus_nvidia",
+     "recent": 712,
+     "baseline": 984,
+     "recent_share": 2.325,
+     "baseline_share": 1.1029,
+     "lift": 2.108,
+     "examples": [
+      {
+       "title": "Nvidia Reinstates Jensen Huang as CEO",
+       "url": "https://news.ycombinator.com/item?id=50611576",
+       "score": 2868,
+       "date": "2026-11-23"
+      },
+      {
+       "title": "Jensen Huang Reinstated as Nvidia CEO",
+       "url": "https://news.ycombinator.com/item?id=50611588",
+       "score": 1714,
+       "date": "2026-11-23"
+      },
+      {
+       "title": "Nvidia is preparing to oust Jensen Huang",
+       "url": "https://news.ycombinator.com/item?id=50459703",
+       "score": 1227,
+       "date": "2026-11-11"
+      }
+     ]
+    },
+    {
+     "topic": "funding_bubble",
+     "recent": 140,
+     "baseline": 265,
+     "recent_share": 0.4572,
+     "baseline_share": 0.297,
+     "lift": 1.539,
+     "examples": [
+      {
+       "title": "Anthropic IPO",
+       "url": "https://news.ycombinator.com/item?id=50465829",
+       "score": 1007,
+       "date": "2026-11-12"
+      },
+      {
+       "title": "I'm not convinced the AI bubble exists",
+       "url": "https://news.ycombinator.com/item?id=50418975",
+       "score": 579,
+       "date": "2026-11-08"
+      },
+      {
+       "title": "Anthropic breaks below $83 IPO price",
+       "url": "https://news.ycombinator.com/item?id=50627836",
+       "score": 435,
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "topic": "google_gemini",
+     "recent": 154,
+     "baseline": 302,
+     "recent_share": 0.5029,
+     "baseline_share": 0.3385,
+     "lift": 1.486,
+     "examples": [
+      {
+       "title": "Gemini 4 Neon",
+       "url": "https://news.ycombinator.com/item?id=50552424",
+       "score": 1071,
+       "date": "2026-11-18"
+      },
+      {
+       "title": "Google Gemini routes personal Drive files and emails to human annotators",
+       "url": "https://news.ycombinator.com/item?id=50429426",
+       "score": 739,
+       "date": "2026-11-09"
+      },
+      {
+       "title": "Google account banned due to Gemini usage?",
+       "url": "https://news.ycombinator.com/item?id=50687973",
+       "score": 597,
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "topic": "video_generation",
+     "recent": 26,
+     "baseline": 51,
+     "recent_share": 0.0849,
+     "baseline_share": 0.0572,
+     "lift": 1.485,
+     "examples": [
+      {
+       "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+       "url": "https://news.ycombinator.com/item?id=50701055",
+       "score": 17,
+       "date": "2026-11-30"
+      },
+      {
+       "title": "Show HN: Openfal, local image and video generation with a fal-style API",
+       "url": "https://news.ycombinator.com/item?id=50647219",
+       "score": 15,
+       "date": "2026-11-25"
+      },
+      {
+       "title": "FastFrames: Video Generation at Interactive Latency",
+       "url": "https://news.ycombinator.com/item?id=50638006",
+       "score": 10,
+       "date": "2026-11-25"
+      }
+     ]
+    },
+    {
+     "topic": "copyright_licensing",
+     "recent": 58,
+     "baseline": 118,
+     "recent_share": 0.1894,
+     "baseline_share": 0.1323,
+     "lift": 1.432,
+     "examples": [
+      {
+       "title": "Black high school students sue after AI mistakes Doritos bag for gun",
+       "url": "https://news.ycombinator.com/item?id=50554641",
+       "score": 120,
+       "date": "2026-11-19"
+      },
+      {
+       "title": "Character.AI to auction chats from 2.1M minors\u2019 accounts, 42 AGs sue to stop it",
+       "url": "https://news.ycombinator.com/item?id=50721170",
+       "score": 49,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+       "url": "https://news.ycombinator.com/item?id=50743541",
+       "score": 48,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "ai_search",
+     "recent": 48,
+     "baseline": 110,
+     "recent_share": 0.1567,
+     "baseline_share": 0.1233,
+     "lift": 1.271,
+     "examples": [
+      {
+       "title": "Perplexity and Intelligence",
+       "url": "https://news.ycombinator.com/item?id=50601525",
+       "score": 721,
+       "date": "2026-11-22"
+      },
+      {
+       "title": "Perplexity and Cloudflare decision models carry China bias",
+       "url": "https://news.ycombinator.com/item?id=50688934",
+       "score": 114,
+       "date": "2026-11-29"
+      },
+      {
+       "title": "Lowering Perplexity Without Scaling",
+       "url": "https://news.ycombinator.com/item?id=50607512",
+       "score": 101,
+       "date": "2026-11-23"
+      }
+     ]
+    },
+    {
+     "topic": "ai_chips",
+     "recent": 70,
+     "baseline": 161,
+     "recent_share": 0.2286,
+     "baseline_share": 0.1805,
+     "lift": 1.267,
+     "examples": [
+      {
+       "title": "TPU 8tx and TPU 8i Max",
+       "url": "https://news.ycombinator.com/item?id=50432831",
+       "score": 259,
+       "date": "2026-11-09"
+      },
+      {
+       "title": "Cerebras Disaggregated Inference",
+       "url": "https://news.ycombinator.com/item?id=50540472",
+       "score": 109,
+       "date": "2026-11-18"
+      },
+      {
+       "title": "Show HN: TrnRT \u2013 An open-source LLM inference engine for AWS Trainium",
+       "url": "https://news.ycombinator.com/item?id=50533270",
+       "score": 54,
+       "date": "2026-11-17"
+      }
+     ]
+    },
+    {
+     "topic": "mcp",
+     "recent": 277,
+     "baseline": 653,
+     "recent_share": 0.9045,
+     "baseline_share": 0.7319,
+     "lift": 1.236,
+     "examples": [
+      {
+       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+       "url": "https://news.ycombinator.com/item?id=50653477",
+       "score": 429,
+       "date": "2026-11-26"
+      },
+      {
+       "title": "Pandex \u2013 Official European Law for AI Agents, over MCP",
+       "url": "https://news.ycombinator.com/item?id=50593481",
+       "score": 141,
+       "date": "2026-11-21"
+      },
+      {
+       "title": "OpenAI mcpfs: MCP Filesystem Tools",
+       "url": "https://news.ycombinator.com/item?id=50773105",
+       "score": 140,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "topic": "inference_serving",
+     "recent": 67,
+     "baseline": 158,
+     "recent_share": 0.2188,
+     "baseline_share": 0.1771,
+     "lift": 1.235,
+     "examples": [
+      {
+       "title": "6 Hours of YouTube and 85 handtyped pages of notes on LLM Inference \u2013 Start here",
+       "url": "https://news.ycombinator.com/item?id=50424199",
+       "score": 80,
+       "date": "2026-11-09"
+      },
+      {
+       "title": "Show HN: TrnRT \u2013 An open-source LLM inference engine for AWS Trainium",
+       "url": "https://news.ycombinator.com/item?id=50533270",
+       "score": 54,
+       "date": "2026-11-17"
+      },
+      {
+       "title": "Qe \u2013 Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+       "url": "https://news.ycombinator.com/item?id=50774037",
+       "score": 41,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "topic": "qwen",
+     "recent": 101,
+     "baseline": 240,
+     "recent_share": 0.3298,
+     "baseline_share": 0.269,
+     "lift": 1.226,
+     "examples": [
+      {
+       "title": "Qwen4-35B-A3B",
+       "url": "https://news.ycombinator.com/item?id=50755448",
+       "score": 1032,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "Qwen4-Max",
+       "url": "https://news.ycombinator.com/item?id=50513215",
+       "score": 884,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+       "url": "https://news.ycombinator.com/item?id=50603845",
+       "score": 782,
+       "date": "2026-11-22"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "openai",
+     "recent": 311,
+     "baseline": 1572,
+     "recent_share": 1.0155,
+     "baseline_share": 1.7619,
+     "lift": 0.576
+    },
+    {
+     "topic": "xai_grok",
+     "recent": 38,
+     "baseline": 175,
+     "recent_share": 0.1241,
+     "baseline_share": 0.1961,
+     "lift": 0.633
+    },
+    {
+     "topic": "safety_security",
+     "recent": 48,
+     "baseline": 220,
+     "recent_share": 0.1567,
+     "baseline_share": 0.2466,
+     "lift": 0.636
+    },
+    {
+     "topic": "robotics",
+     "recent": 23,
+     "baseline": 99,
+     "recent_share": 0.0751,
+     "baseline_share": 0.111,
+     "lift": 0.677
+    },
+    {
+     "topic": "other_china_labs",
+     "recent": 39,
+     "baseline": 162,
+     "recent_share": 0.1274,
+     "baseline_share": 0.1816,
+     "lift": 0.701
+    }
+   ]
+  },
+  "hf_papers": {
+   "recent_total": 886,
+   "baseline_total": 2391,
+   "ai_share_recent": 55.418,
+   "ai_share_baseline": 59.013,
+   "rising": [
+    {
+     "topic": "gpus_nvidia",
+     "recent": 79,
+     "baseline": 128,
+     "recent_share": 8.9165,
+     "baseline_share": 5.3534,
+     "lift": 1.666,
+     "examples": [
+      {
+       "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+       "url": "https://huggingface.co/papers/2611.29897",
+       "score": 233,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+       "url": "https://huggingface.co/papers/2611.41659",
+       "score": 186,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+       "url": "https://huggingface.co/papers/2612.03907",
+       "score": 133,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "other_china_labs",
+     "recent": 29,
+     "baseline": 49,
+     "recent_share": 3.2731,
+     "baseline_share": 2.0494,
+     "lift": 1.597,
+     "examples": [
+      {
+       "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+       "url": "https://huggingface.co/papers/2612.03900",
+       "score": 64,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
+       "url": "https://huggingface.co/papers/2611.12164",
+       "score": 64,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+       "url": "https://huggingface.co/papers/2612.07395",
+       "score": 55,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "video_generation",
+     "recent": 95,
+     "baseline": 173,
+     "recent_share": 10.7223,
+     "baseline_share": 7.2355,
+     "lift": 1.482,
+     "examples": [
+      {
+       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+       "url": "https://huggingface.co/papers/2612.02428",
+       "score": 125,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+       "url": "https://huggingface.co/papers/2611.15789",
+       "score": 87,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+       "url": "https://huggingface.co/papers/2612.03900",
+       "score": 64,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "google_gemini",
+     "recent": 36,
+     "baseline": 70,
+     "recent_share": 4.0632,
+     "baseline_share": 2.9276,
+     "lift": 1.388,
+     "examples": [
+      {
+       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+       "url": "https://huggingface.co/papers/2612.02442",
+       "score": 108,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory",
+       "url": "https://huggingface.co/papers/2611.36464",
+       "score": 88,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+       "url": "https://huggingface.co/papers/2612.04464",
+       "score": 80,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "coding_assistants",
+     "recent": 87,
+     "baseline": 170,
+     "recent_share": 9.8194,
+     "baseline_share": 7.11,
+     "lift": 1.381,
+     "examples": [
+      {
+       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+       "url": "https://huggingface.co/papers/2612.02442",
+       "score": 108,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "Agentic Geometric Perception",
+       "url": "https://huggingface.co/papers/2612.06322",
+       "score": 90,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+       "url": "https://huggingface.co/papers/2611.15789",
+       "score": 87,
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "topic": "kv_cache",
+     "recent": 26,
+     "baseline": 53,
+     "recent_share": 2.9345,
+     "baseline_share": 2.2166,
+     "lift": 1.324,
+     "examples": [
+      {
+       "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+       "url": "https://huggingface.co/papers/2611.34821",
+       "score": 110,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Infrathon: Benchmarking Language Agents for Real-World, Long-Horizon AI Infra Optimization",
+       "url": "https://huggingface.co/papers/2611.11995",
+       "score": 56,
+       "date": "2026-11-10"
+      },
+      {
+       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+       "url": "https://huggingface.co/papers/2612.07395",
+       "score": 55,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "robotics",
+     "recent": 138,
+     "baseline": 286,
+     "recent_share": 15.5756,
+     "baseline_share": 11.9615,
+     "lift": 1.302,
+     "examples": [
+      {
+       "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+       "url": "https://huggingface.co/papers/2611.29897",
+       "score": 233,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+       "url": "https://huggingface.co/papers/2612.04362",
+       "score": 209,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+       "url": "https://huggingface.co/papers/2611.18397",
+       "score": 156,
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "topic": "multimodal",
+     "recent": 229,
+     "baseline": 475,
+     "recent_share": 25.8465,
+     "baseline_share": 19.8662,
+     "lift": 1.301,
+     "examples": [
+      {
+       "title": "Jeveration: System One Models Now Generate",
+       "url": "https://huggingface.co/papers/2611.24738",
+       "score": 157,
+       "date": "2026-11-19"
+      },
+      {
+       "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+       "url": "https://huggingface.co/papers/2611.18397",
+       "score": 156,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+       "url": "https://huggingface.co/papers/2612.03216",
+       "score": 113,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "moe",
+     "recent": 29,
+     "baseline": 62,
+     "recent_share": 3.2731,
+     "baseline_share": 2.5931,
+     "lift": 1.262,
+     "examples": [
+      {
+       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+       "url": "https://huggingface.co/papers/2611.41659",
+       "score": 186,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+       "url": "https://huggingface.co/papers/2611.34821",
+       "score": 110,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Sage S2.1 Flash Technical Report",
+       "url": "https://huggingface.co/papers/2611.21072",
+       "score": 102,
+       "date": "2026-11-17"
+      }
+     ]
+    },
+    {
+     "topic": "anthropic_claude",
+     "recent": 38,
+     "baseline": 85,
+     "recent_share": 4.2889,
+     "baseline_share": 3.555,
+     "lift": 1.206,
+     "examples": [
+      {
+       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+       "url": "https://huggingface.co/papers/2611.34232",
+       "score": 128,
+       "date": "2026-11-27"
+      },
+      {
+       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+       "url": "https://huggingface.co/papers/2612.02442",
+       "score": 108,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "WorldLeague: Benchmarking Physical Agency",
+       "url": "https://huggingface.co/papers/2611.30989",
+       "score": 87,
+       "date": "2026-11-24"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "openai",
+     "recent": 23,
+     "baseline": 106,
+     "recent_share": 2.5959,
+     "baseline_share": 4.4333,
+     "lift": 0.586
+    },
+    {
+     "topic": "long_context",
+     "recent": 25,
+     "baseline": 103,
+     "recent_share": 2.8217,
+     "baseline_share": 4.3078,
+     "lift": 0.655
+    },
+    {
+     "topic": "reasoning",
+     "recent": 153,
+     "baseline": 585,
+     "recent_share": 17.2686,
+     "baseline_share": 24.4668,
+     "lift": 0.706
+    },
+    {
+     "topic": "safety_security",
+     "recent": 21,
+     "baseline": 80,
+     "recent_share": 2.3702,
+     "baseline_share": 3.3459,
+     "lift": 0.708
+    },
+    {
+     "topic": "embeddings_vector_search",
+     "recent": 37,
+     "baseline": 140,
+     "recent_share": 4.1761,
+     "baseline_share": 5.8553,
+     "lift": 0.713
+    }
+   ]
+  },
+  "hf_models": {
+   "recent_total": 50551,
+   "baseline_total": 138316,
+   "ai_share_recent": 37.572,
+   "ai_share_baseline": 34.749,
+   "rising": [
+    {
+     "topic": "mcp",
+     "recent": 122,
+     "baseline": 125,
+     "recent_share": 0.2413,
+     "baseline_share": 0.0904,
+     "lift": 2.67,
+     "examples": [
+      {
+       "title": "vivekparikh-ideas/mcp-dispatch-qwen3-1.7b",
+       "url": "https://huggingface.co/vivekparikh-ideas/mcp-dispatch-qwen3-1.7b",
+       "score": 7,
+       "date": "2026-11-30"
+      },
+      {
+       "title": "gizai/Qwen4-35B-A3B-Gizlang-NV4",
+       "url": "https://huggingface.co/gizai/Qwen4-35B-A3B-Gizlang-NV4",
+       "score": 4,
+       "date": "2026-12-07"
+      },
+      {
+       "title": "prabhurajvardhan/photon-v0-int4",
+       "url": "https://huggingface.co/prabhurajvardhan/photon-v0-int4",
+       "score": 3,
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "topic": "autonomous_driving",
+     "recent": 94,
+     "baseline": 143,
+     "recent_share": 0.186,
+     "baseline_share": 0.1034,
+     "lift": 1.799,
+     "examples": [
+      {
+       "title": "kandinskylab/Kandinsky-WM-1.5-AV",
+       "url": "https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV",
+       "score": 7,
+       "date": "2026-11-26"
+      },
+      {
+       "title": "SORALab/TriCosmos-2.5-predict",
+       "url": "https://huggingface.co/SORALab/TriCosmos-2.5-predict",
+       "score": 4,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "apex-compute/apex-alpamini",
+       "url": "https://huggingface.co/apex-compute/apex-alpamini",
+       "score": 3,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "rag",
+     "recent": 459,
+     "baseline": 733,
+     "recent_share": 0.908,
+     "baseline_share": 0.5299,
+     "lift": 1.713,
+     "examples": [
+      {
+       "title": "FINAL-Bench/Darwin-35B-ColdWeight",
+       "url": "https://huggingface.co/FINAL-Bench/Darwin-35B-ColdWeight",
+       "score": 24,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "nlpai-lab/LEAN-base",
+       "url": "https://huggingface.co/nlpai-lab/LEAN-base",
+       "score": 24,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "NoMusic/LSLM-1",
+       "url": "https://huggingface.co/NoMusic/LSLM-1",
+       "score": 20,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "topic": "ai_chips",
+     "recent": 278,
+     "baseline": 455,
+     "recent_share": 0.5499,
+     "baseline_share": 0.329,
+     "lift": 1.672,
+     "examples": [
+      {
+       "title": "ypipe/gliner-neuro-symbolic-extractor",
+       "url": "https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor",
+       "score": 5,
+       "date": "2026-11-20"
+      },
+      {
+       "title": "FastFlowLM/Qwen4-35B-A3B-NPU2",
+       "url": "https://huggingface.co/FastFlowLM/Qwen4-35B-A3B-NPU2",
+       "score": 3,
+       "date": "2026-12-05"
+      },
+      {
+       "title": "kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4",
+       "url": "https://huggingface.co/kapitoshkina-ai/ERNIE-5.5-Flash-Preview-WHT128-HLUT4",
+       "score": 3,
+       "date": "2026-11-25"
+      }
+     ]
+    },
+    {
+     "topic": "hallucination",
+     "recent": 98,
+     "baseline": 173,
+     "recent_share": 0.1939,
+     "baseline_share": 0.1251,
+     "lift": 1.55,
+     "examples": [
+      {
+       "title": "inclusionAI/DeepSeek-V4.1-Flash-1017-singprobe",
+       "url": "https://huggingface.co/inclusionAI/DeepSeek-V4.1-Flash-1017-singprobe",
+       "score": 5,
+       "date": "2026-11-19"
+      },
+      {
+       "title": "ELEJOAI/Wren-Translate-270M-6L",
+       "url": "https://huggingface.co/ELEJOAI/Wren-Translate-270M-6L",
+       "score": 4,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "Laksh99/inkling-2-mini-indic-wisdom-lora",
+       "url": "https://huggingface.co/Laksh99/inkling-2-mini-indic-wisdom-lora",
+       "score": 2,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "interpretability",
+     "recent": 358,
+     "baseline": 647,
+     "recent_share": 0.7082,
+     "baseline_share": 0.4678,
+     "lift": 1.514,
+     "examples": [
+      {
+       "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+       "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+       "score": 164,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "kabachuha/GigaChat4-37B-A4B-control-vectors",
+       "url": "https://huggingface.co/kabachuha/GigaChat4-37B-A4B-control-vectors",
+       "score": 9,
+       "date": "2026-11-29"
+      },
+      {
+       "title": "Cudecnik/Qwen4-35B-A3B-steering-matrix",
+       "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix",
+       "score": 5,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "moe",
+     "recent": 3477,
+     "baseline": 6447,
+     "recent_share": 6.8782,
+     "baseline_share": 4.6611,
+     "lift": 1.476,
+     "examples": [
+      {
+       "title": "Qwen/Qwen4-35B-A3B",
+       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "score": 6769,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "thinkingmachines/Inkling-2-Mini",
+       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+       "score": 5674,
+       "date": "2026-11-17"
+      },
+      {
+       "title": "autotrust/inkling-2-mini-concise",
+       "url": "https://huggingface.co/autotrust/inkling-2-mini-concise",
+       "score": 2652,
+       "date": "2026-11-22"
+      }
+     ]
+    },
+    {
+     "topic": "kv_cache",
+     "recent": 82,
+     "baseline": 154,
+     "recent_share": 0.1622,
+     "baseline_share": 0.1113,
+     "lift": 1.457,
+     "examples": [
+      {
+       "title": "obitresearch/Obit-Mallard-1.0-27B",
+       "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+       "score": 22,
+       "date": "2026-11-30"
+      },
+      {
+       "title": "klein-ml/KV1-1.2B",
+       "url": "https://huggingface.co/klein-ml/KV1-1.2B",
+       "score": 9,
+       "date": "2026-11-14"
+      },
+      {
+       "title": "dihazkawsar/Ember-1-Preview-GGUF",
+       "url": "https://huggingface.co/dihazkawsar/Ember-1-Preview-GGUF",
+       "score": 2,
+       "date": "2026-12-07"
+      }
+     ]
+    },
+    {
+     "topic": "speculative_decoding",
+     "recent": 1026,
+     "baseline": 1947,
+     "recent_share": 2.0296,
+     "baseline_share": 1.4076,
+     "lift": 1.442,
+     "examples": [
+      {
+       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+       "score": 1060,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+       "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+       "score": 400,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "sliderforthewin/Looped-Qwen3.8-27B",
+       "url": "https://huggingface.co/sliderforthewin/Looped-Qwen3.8-27B",
+       "score": 230,
+       "date": "2026-11-27"
+      }
+     ]
+    },
+    {
+     "topic": "computer_use",
+     "recent": 155,
+     "baseline": 304,
+     "recent_share": 0.3066,
+     "baseline_share": 0.2198,
+     "lift": 1.395,
+     "examples": [
+      {
+       "title": "KORMo-VL/KORMo-Web-11B",
+       "url": "https://huggingface.co/KORMo-VL/KORMo-Web-11B",
+       "score": 170,
+       "date": "2026-11-14"
+      },
+      {
+       "title": "microsoft/Sico-GUI-4B",
+       "url": "https://huggingface.co/microsoft/Sico-GUI-4B",
+       "score": 45,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "FineEnvs/DesignWorld-35B-RL",
+       "url": "https://huggingface.co/FineEnvs/DesignWorld-35B-RL",
+       "score": 21,
+       "date": "2026-11-30"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "anthropic_claude",
+     "recent": 121,
+     "baseline": 381,
+     "recent_share": 0.2394,
+     "baseline_share": 0.2755,
+     "lift": 0.869
+    },
+    {
+     "topic": "chatbots",
+     "recent": 78,
+     "baseline": 233,
+     "recent_share": 0.1543,
+     "baseline_share": 0.1685,
+     "lift": 0.916
+    },
+    {
+     "topic": "evals_benchmarks",
+     "recent": 548,
+     "baseline": 1594,
+     "recent_share": 1.0841,
+     "baseline_share": 1.1524,
+     "lift": 0.941
+    },
+    {
+     "topic": "robotics",
+     "recent": 2692,
+     "baseline": 7694,
+     "recent_share": 5.3253,
+     "baseline_share": 5.5626,
+     "lift": 0.957
+    },
+    {
+     "topic": "mistral",
+     "recent": 392,
+     "baseline": 1107,
+     "recent_share": 0.7755,
+     "baseline_share": 0.8003,
+     "lift": 0.969
+    }
+   ]
+  }
+ },
+ "everywhere": [
+  "google_gemini",
+  "gpus_nvidia",
+  "kv_cache"
+ ]
+}
