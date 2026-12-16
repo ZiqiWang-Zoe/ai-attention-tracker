@@ -1,0 +1,1001 @@
+{
+ "as_of": "2026-12-15",
+ "recent_days": 30,
+ "baseline_days": 90,
+ "sources": {
+  "hn": {
+   "recent_total": 32104,
+   "baseline_total": 88832,
+   "ai_share_recent": 19.209,
+   "ai_share_baseline": 20.692,
+   "rising": [
+    {
+     "topic": "gpus_nvidia",
+     "recent": 678,
+     "baseline": 1106,
+     "recent_share": 2.1119,
+     "baseline_share": 1.245,
+     "lift": 1.696,
+     "examples": [
+      {
+       "title": "Nvidia Reinstates Jensen Huang as CEO",
+       "url": "https://news.ycombinator.com/item?id=50611576",
+       "score": 2868,
+       "date": "2026-11-23"
+      },
+      {
+       "title": "Jensen Huang Reinstated as Nvidia CEO",
+       "url": "https://news.ycombinator.com/item?id=50611588",
+       "score": 1714,
+       "date": "2026-11-23"
+      },
+      {
+       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+       "url": "https://news.ycombinator.com/item?id=50698903",
+       "score": 955,
+       "date": "2026-11-30"
+      }
+     ]
+    },
+    {
+     "topic": "video_generation",
+     "recent": 27,
+     "baseline": 49,
+     "recent_share": 0.0841,
+     "baseline_share": 0.0552,
+     "lift": 1.525,
+     "examples": [
+      {
+       "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+       "url": "https://news.ycombinator.com/item?id=50701055",
+       "score": 17,
+       "date": "2026-11-30"
+      },
+      {
+       "title": "Show HN: Openfal, local image and video generation with a fal-style API",
+       "url": "https://news.ycombinator.com/item?id=50647219",
+       "score": 15,
+       "date": "2026-11-25"
+      },
+      {
+       "title": "JetBrains interviews Andreas Kling about Ladybird [video]",
+       "url": "https://news.ycombinator.com/item?id=50909690",
+       "score": 10,
+       "date": "2026-12-15"
+      }
+     ]
+    },
+    {
+     "topic": "qwen",
+     "recent": 117,
+     "baseline": 226,
+     "recent_share": 0.3644,
+     "baseline_share": 0.2544,
+     "lift": 1.432,
+     "examples": [
+      {
+       "title": "Qwen4-35B-A3B",
+       "url": "https://news.ycombinator.com/item?id=50755448",
+       "score": 1036,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "Qwen4-Max",
+       "url": "https://news.ycombinator.com/item?id=50513215",
+       "score": 884,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
+       "url": "https://news.ycombinator.com/item?id=50603845",
+       "score": 782,
+       "date": "2026-11-22"
+      }
+     ]
+    },
+    {
+     "topic": "google_gemini",
+     "recent": 158,
+     "baseline": 309,
+     "recent_share": 0.4922,
+     "baseline_share": 0.3478,
+     "lift": 1.415,
+     "examples": [
+      {
+       "title": "Gemini 4 Neon",
+       "url": "https://news.ycombinator.com/item?id=50552424",
+       "score": 1071,
+       "date": "2026-11-18"
+      },
+      {
+       "title": "Gemini Agent",
+       "url": "https://news.ycombinator.com/item?id=50893169",
+       "score": 628,
+       "date": "2026-12-14"
+      },
+      {
+       "title": "Google account banned due to Gemini usage?",
+       "url": "https://news.ycombinator.com/item?id=50687973",
+       "score": 597,
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "topic": "kv_cache",
+     "recent": 26,
+     "baseline": 52,
+     "recent_share": 0.081,
+     "baseline_share": 0.0585,
+     "lift": 1.384,
+     "examples": [
+      {
+       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+       "url": "https://news.ycombinator.com/item?id=50717029",
+       "score": 464,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Show HN: Mallard 1.0 \u2013 Qwen 3.8 with 5.2x smaller KV cache, similar performance",
+       "url": "https://news.ycombinator.com/item?id=50750116",
+       "score": 9,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "Prompt caching made my AI agents 3x cheaper, then the tests started biting",
+       "url": "https://news.ycombinator.com/item?id=50787527",
+       "score": 8,
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "topic": "ai_chips",
+     "recent": 75,
+     "baseline": 159,
+     "recent_share": 0.2336,
+     "baseline_share": 0.179,
+     "lift": 1.305,
+     "examples": [
+      {
+       "title": "Cerebras Disaggregated Inference",
+       "url": "https://news.ycombinator.com/item?id=50540472",
+       "score": 109,
+       "date": "2026-11-18"
+      },
+      {
+       "title": "Show HN: TrnRT \u2013 An open-source LLM inference engine for AWS Trainium",
+       "url": "https://news.ycombinator.com/item?id=50533270",
+       "score": 54,
+       "date": "2026-11-17"
+      },
+      {
+       "title": "Mainline Linux 7.1 on the $29 Cubie A7Z \u2013 Dual 4-Lane ISP and Open NPU",
+       "url": "https://news.ycombinator.com/item?id=50787980",
+       "score": 46,
+       "date": "2026-12-06"
+      }
+     ]
+    },
+    {
+     "topic": "mcp",
+     "recent": 307,
+     "baseline": 657,
+     "recent_share": 0.9563,
+     "baseline_share": 0.7396,
+     "lift": 1.293,
+     "examples": [
+      {
+       "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+       "url": "https://news.ycombinator.com/item?id=50653477",
+       "score": 429,
+       "date": "2026-11-26"
+      },
+      {
+       "title": "Pandex \u2013 Official European Law for AI Agents, over MCP",
+       "url": "https://news.ycombinator.com/item?id=50593481",
+       "score": 141,
+       "date": "2026-11-21"
+      },
+      {
+       "title": "OpenAI mcpfs: MCP Filesystem Tools",
+       "url": "https://news.ycombinator.com/item?id=50773105",
+       "score": 140,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "topic": "autonomous_driving",
+     "recent": 58,
+     "baseline": 125,
+     "recent_share": 0.1807,
+     "baseline_share": 0.1407,
+     "lift": 1.284,
+     "examples": [
+      {
+       "title": "What insurance claims say about Waymo safety",
+       "url": "https://news.ycombinator.com/item?id=50857341",
+       "score": 212,
+       "date": "2026-12-11"
+      },
+      {
+       "title": "A man in Denver has been throwing eggs at Waymo vehicles",
+       "url": "https://news.ycombinator.com/item?id=50659918",
+       "score": 76,
+       "date": "2026-11-26"
+      },
+      {
+       "title": "California bans Waymo autonomous vehicles from state freeways",
+       "url": "https://news.ycombinator.com/item?id=50538841",
+       "score": 67,
+       "date": "2026-11-17"
+      }
+     ]
+    },
+    {
+     "topic": "copyright_licensing",
+     "recent": 57,
+     "baseline": 123,
+     "recent_share": 0.1775,
+     "baseline_share": 0.1385,
+     "lift": 1.282,
+     "examples": [
+      {
+       "title": "Black high school students sue after AI mistakes Doritos bag for gun",
+       "url": "https://news.ycombinator.com/item?id=50554641",
+       "score": 120,
+       "date": "2026-11-19"
+      },
+      {
+       "title": "Character.AI to auction chats from 2.1M minors\u2019 accounts, 42 AGs sue to stop it",
+       "url": "https://news.ycombinator.com/item?id=50721170",
+       "score": 49,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+       "url": "https://news.ycombinator.com/item?id=50743541",
+       "score": 48,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "ai_search",
+     "recent": 49,
+     "baseline": 111,
+     "recent_share": 0.1526,
+     "baseline_share": 0.125,
+     "lift": 1.221,
+     "examples": [
+      {
+       "title": "Perplexity and Intelligence",
+       "url": "https://news.ycombinator.com/item?id=50601525",
+       "score": 721,
+       "date": "2026-11-22"
+      },
+      {
+       "title": "Perplexity and Cloudflare decision models carry China bias",
+       "url": "https://news.ycombinator.com/item?id=50688934",
+       "score": 114,
+       "date": "2026-11-29"
+      },
+      {
+       "title": "Lowering Perplexity Without Scaling",
+       "url": "https://news.ycombinator.com/item?id=50607512",
+       "score": 101,
+       "date": "2026-11-23"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "robotics",
+     "recent": 20,
+     "baseline": 106,
+     "recent_share": 0.0623,
+     "baseline_share": 0.1193,
+     "lift": 0.522
+    },
+    {
+     "topic": "safety_security",
+     "recent": 44,
+     "baseline": 226,
+     "recent_share": 0.1371,
+     "baseline_share": 0.2544,
+     "lift": 0.539
+    },
+    {
+     "topic": "xai_grok",
+     "recent": 34,
+     "baseline": 160,
+     "recent_share": 0.1059,
+     "baseline_share": 0.1801,
+     "lift": 0.588
+    },
+    {
+     "topic": "openai",
+     "recent": 359,
+     "baseline": 1510,
+     "recent_share": 1.1182,
+     "baseline_share": 1.6998,
+     "lift": 0.658
+    },
+    {
+     "topic": "deepseek",
+     "recent": 52,
+     "baseline": 216,
+     "recent_share": 0.162,
+     "baseline_share": 0.2432,
+     "lift": 0.666
+    }
+   ]
+  },
+  "hf_papers": {
+   "recent_total": 1015,
+   "baseline_total": 2373,
+   "ai_share_recent": 53.498,
+   "ai_share_baseline": 58.913,
+   "rising": [
+    {
+     "topic": "other_china_labs",
+     "recent": 43,
+     "baseline": 48,
+     "recent_share": 4.2365,
+     "baseline_share": 2.0228,
+     "lift": 2.094,
+     "examples": [
+      {
+       "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+       "url": "https://huggingface.co/papers/2612.20313",
+       "score": 97,
+       "date": "2026-12-15"
+      },
+      {
+       "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+       "url": "https://huggingface.co/papers/2612.14777",
+       "score": 97,
+       "date": "2026-12-11"
+      },
+      {
+       "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+       "url": "https://huggingface.co/papers/2612.11463",
+       "score": 90,
+       "date": "2026-12-10"
+      }
+     ]
+    },
+    {
+     "topic": "video_generation",
+     "recent": 116,
+     "baseline": 169,
+     "recent_share": 11.4286,
+     "baseline_share": 7.1218,
+     "lift": 1.605,
+     "examples": [
+      {
+       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+       "url": "https://huggingface.co/papers/2612.05429",
+       "score": 194,
+       "date": "2026-12-08"
+      },
+      {
+       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+       "url": "https://huggingface.co/papers/2612.02428",
+       "score": 125,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+       "url": "https://huggingface.co/papers/2612.11222",
+       "score": 121,
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "topic": "gpus_nvidia",
+     "recent": 93,
+     "baseline": 136,
+     "recent_share": 9.1626,
+     "baseline_share": 5.7311,
+     "lift": 1.599,
+     "examples": [
+      {
+       "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+       "url": "https://huggingface.co/papers/2611.29897",
+       "score": 233,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+       "url": "https://huggingface.co/papers/2612.05429",
+       "score": 194,
+       "date": "2026-12-08"
+      },
+      {
+       "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
+       "url": "https://huggingface.co/papers/2612.03907",
+       "score": 144,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "coding_assistants",
+     "recent": 111,
+     "baseline": 167,
+     "recent_share": 10.936,
+     "baseline_share": 7.0375,
+     "lift": 1.554,
+     "examples": [
+      {
+       "title": "Coding2Anything",
+       "url": "https://huggingface.co/papers/2612.11844",
+       "score": 162,
+       "date": "2026-12-10"
+      },
+      {
+       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+       "url": "https://huggingface.co/papers/2612.17181",
+       "score": 127,
+       "date": "2026-12-11"
+      },
+      {
+       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+       "url": "https://huggingface.co/papers/2612.02442",
+       "score": 114,
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "topic": "robotics",
+     "recent": 172,
+     "baseline": 291,
+     "recent_share": 16.9458,
+     "baseline_share": 12.263,
+     "lift": 1.382,
+     "examples": [
+      {
+       "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+       "url": "https://huggingface.co/papers/2611.29897",
+       "score": 233,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+       "url": "https://huggingface.co/papers/2611.18397",
+       "score": 156,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+       "url": "https://huggingface.co/papers/2611.18359",
+       "score": 141,
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "topic": "multimodal",
+     "recent": 265,
+     "baseline": 466,
+     "recent_share": 26.1084,
+     "baseline_share": 19.6376,
+     "lift": 1.33,
+     "examples": [
+      {
+       "title": "Jeveration: System One Models Now Generate",
+       "url": "https://huggingface.co/papers/2611.24738",
+       "score": 157,
+       "date": "2026-11-19"
+      },
+      {
+       "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+       "url": "https://huggingface.co/papers/2611.18397",
+       "score": 156,
+       "date": "2026-11-16"
+      },
+      {
+       "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+       "url": "https://huggingface.co/papers/2612.03216",
+       "score": 111,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "kv_cache",
+     "recent": 30,
+     "baseline": 54,
+     "recent_share": 2.9557,
+     "baseline_share": 2.2756,
+     "lift": 1.299,
+     "examples": [
+      {
+       "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+       "url": "https://huggingface.co/papers/2611.34821",
+       "score": 110,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+       "url": "https://huggingface.co/papers/2612.07395",
+       "score": 60,
+       "date": "2026-12-07"
+      },
+      {
+       "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+       "url": "https://huggingface.co/papers/2612.11533",
+       "score": 53,
+       "date": "2026-12-08"
+      }
+     ]
+    },
+    {
+     "topic": "world_models",
+     "recent": 78,
+     "baseline": 144,
+     "recent_share": 7.6847,
+     "baseline_share": 6.0683,
+     "lift": 1.266,
+     "examples": [
+      {
+       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+       "url": "https://huggingface.co/papers/2612.17181",
+       "score": 127,
+       "date": "2026-12-11"
+      },
+      {
+       "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+       "url": "https://huggingface.co/papers/2612.11222",
+       "score": 121,
+       "date": "2026-12-08"
+      },
+      {
+       "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+       "url": "https://huggingface.co/papers/2612.05086",
+       "score": 119,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "anthropic_claude",
+     "recent": 46,
+     "baseline": 87,
+     "recent_share": 4.532,
+     "baseline_share": 3.6662,
+     "lift": 1.236,
+     "examples": [
+      {
+       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+       "url": "https://huggingface.co/papers/2611.34232",
+       "score": 128,
+       "date": "2026-11-27"
+      },
+      {
+       "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+       "url": "https://huggingface.co/papers/2612.02442",
+       "score": 114,
+       "date": "2026-12-02"
+      },
+      {
+       "title": "WorldLeague: Benchmarking Physical Agency",
+       "url": "https://huggingface.co/papers/2611.30989",
+       "score": 87,
+       "date": "2026-11-24"
+      }
+     ]
+    },
+    {
+     "topic": "moe",
+     "recent": 33,
+     "baseline": 65,
+     "recent_share": 3.2512,
+     "baseline_share": 2.7391,
+     "lift": 1.187,
+     "examples": [
+      {
+       "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+       "url": "https://huggingface.co/papers/2612.05429",
+       "score": 194,
+       "date": "2026-12-08"
+      },
+      {
+       "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
+       "url": "https://huggingface.co/papers/2611.41659",
+       "score": 144,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+       "url": "https://huggingface.co/papers/2612.16318",
+       "score": 118,
+       "date": "2026-12-14"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "openai",
+     "recent": 21,
+     "baseline": 97,
+     "recent_share": 2.069,
+     "baseline_share": 4.0877,
+     "lift": 0.506
+    },
+    {
+     "topic": "embeddings_vector_search",
+     "recent": 37,
+     "baseline": 140,
+     "recent_share": 3.6453,
+     "baseline_share": 5.8997,
+     "lift": 0.618
+    },
+    {
+     "topic": "long_context",
+     "recent": 28,
+     "baseline": 103,
+     "recent_share": 2.7586,
+     "baseline_share": 4.3405,
+     "lift": 0.636
+    },
+    {
+     "topic": "voice_audio",
+     "recent": 26,
+     "baseline": 86,
+     "recent_share": 2.5616,
+     "baseline_share": 3.6241,
+     "lift": 0.707
+    },
+    {
+     "topic": "quantization",
+     "recent": 24,
+     "baseline": 76,
+     "recent_share": 2.3645,
+     "baseline_share": 3.2027,
+     "lift": 0.738
+    }
+   ]
+  },
+  "hf_models": {
+   "recent_total": 54275,
+   "baseline_total": 139803,
+   "ai_share_recent": 40.407,
+   "ai_share_baseline": 34.533,
+   "rising": [
+    {
+     "topic": "mcp",
+     "recent": 181,
+     "baseline": 137,
+     "recent_share": 0.3335,
+     "baseline_share": 0.098,
+     "lift": 3.403,
+     "examples": [
+      {
+       "title": "grafanalabs/o11y-1-flash",
+       "url": "https://huggingface.co/grafanalabs/o11y-1-flash",
+       "score": 26,
+       "date": "2026-12-06"
+      },
+      {
+       "title": "gizai/Qwen4-35B-A3B-Gizlang-NV4",
+       "url": "https://huggingface.co/gizai/Qwen4-35B-A3B-Gizlang-NV4",
+       "score": 12,
+       "date": "2026-12-07"
+      },
+      {
+       "title": "Elfonie/typepatch-lfm3-1.7b-v2",
+       "url": "https://huggingface.co/Elfonie/typepatch-lfm3-1.7b-v2",
+       "score": 10,
+       "date": "2026-12-13"
+      }
+     ]
+    },
+    {
+     "topic": "moe",
+     "recent": 4854,
+     "baseline": 6285,
+     "recent_share": 8.9433,
+     "baseline_share": 4.4956,
+     "lift": 1.989,
+     "examples": [
+      {
+       "title": "Qwen/Qwen4-35B-A3B",
+       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+       "score": 7778,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "thinkingmachines/Inkling-2-Mini",
+       "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+       "score": 5674,
+       "date": "2026-11-17"
+      },
+      {
+       "title": "unsloth/Qwen4-35B-A3B-GGUF",
+       "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+       "score": 3124,
+       "date": "2026-12-03"
+      }
+     ]
+    },
+    {
+     "topic": "autonomous_driving",
+     "recent": 99,
+     "baseline": 152,
+     "recent_share": 0.1824,
+     "baseline_share": 0.1087,
+     "lift": 1.678,
+     "examples": [
+      {
+       "title": "kandinskylab/Kandinsky-WM-1.5-AV",
+       "url": "https://huggingface.co/kandinskylab/Kandinsky-WM-1.5-AV",
+       "score": 7,
+       "date": "2026-11-26"
+      },
+      {
+       "title": "apex-compute/apex-alpamini",
+       "url": "https://huggingface.co/apex-compute/apex-alpamini",
+       "score": 4,
+       "date": "2026-12-07"
+      },
+      {
+       "title": "SORALab/TriCosmos-2.5-predict",
+       "url": "https://huggingface.co/SORALab/TriCosmos-2.5-predict",
+       "score": 4,
+       "date": "2026-11-16"
+      }
+     ]
+    },
+    {
+     "topic": "speculative_decoding",
+     "recent": 1218,
+     "baseline": 1941,
+     "recent_share": 2.2441,
+     "baseline_share": 1.3884,
+     "lift": 1.616,
+     "examples": [
+      {
+       "title": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+       "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+       "score": 1060,
+       "date": "2026-11-24"
+      },
+      {
+       "title": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+       "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+       "score": 465,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "alesha-pro/Looped-Qwen3.8-Flash-Next",
+       "url": "https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next",
+       "score": 400,
+       "date": "2026-12-01"
+      }
+     ]
+    },
+    {
+     "topic": "long_context",
+     "recent": 604,
+     "baseline": 971,
+     "recent_share": 1.1129,
+     "baseline_share": 0.6945,
+     "lift": 1.602,
+     "examples": [
+      {
+       "title": "SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+       "url": "https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF",
+       "score": 832,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+       "url": "https://huggingface.co/dealignai/Qwen4-35B-A3B-UNCENSORED-GGUF",
+       "score": 465,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "Blackfrost-AI/Cyber-Frost-35B",
+       "url": "https://huggingface.co/Blackfrost-AI/Cyber-Frost-35B",
+       "score": 397,
+       "date": "2026-12-04"
+      }
+     ]
+    },
+    {
+     "topic": "kv_cache",
+     "recent": 99,
+     "baseline": 161,
+     "recent_share": 0.1824,
+     "baseline_share": 0.1152,
+     "lift": 1.584,
+     "examples": [
+      {
+       "title": "obitresearch/Obit-Mallard-1.0-27B",
+       "url": "https://huggingface.co/obitresearch/Obit-Mallard-1.0-27B",
+       "score": 22,
+       "date": "2026-11-30"
+      },
+      {
+       "title": "ayaangazali/merc",
+       "url": "https://huggingface.co/ayaangazali/merc",
+       "score": 4,
+       "date": "2026-12-09"
+      },
+      {
+       "title": "punalmanalan/MiniCPM5-15B-A2.5B-Jetson-Looped-Adapters",
+       "url": "https://huggingface.co/punalmanalan/MiniCPM5-15B-A2.5B-Jetson-Looped-Adapters",
+       "score": 4,
+       "date": "2026-12-05"
+      }
+     ]
+    },
+    {
+     "topic": "fp4",
+     "recent": 1372,
+     "baseline": 2280,
+     "recent_share": 2.5279,
+     "baseline_share": 1.6309,
+     "lift": 1.55,
+     "examples": [
+      {
+       "title": "OpenUncensored/Ergo-Uncensored",
+       "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+       "score": 410,
+       "date": "2026-12-01"
+      },
+      {
+       "title": "RadixArk/Qwen4-35B-A3B-NVFP4",
+       "url": "https://huggingface.co/RadixArk/Qwen4-35B-A3B-NVFP4",
+       "score": 386,
+       "date": "2026-12-03"
+      },
+      {
+       "title": "caveman-so/caveling-2-mini",
+       "url": "https://huggingface.co/caveman-so/caveling-2-mini",
+       "score": 284,
+       "date": "2026-11-29"
+      }
+     ]
+    },
+    {
+     "topic": "rag",
+     "recent": 471,
+     "baseline": 786,
+     "recent_share": 0.8678,
+     "baseline_share": 0.5622,
+     "lift": 1.544,
+     "examples": [
+      {
+       "title": "NoMusic/LSLM-1",
+       "url": "https://huggingface.co/NoMusic/LSLM-1",
+       "score": 33,
+       "date": "2026-12-05"
+      },
+      {
+       "title": "FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+       "url": "https://huggingface.co/FINAL-Bench/Darwin-35B-ZTC-ColdWeight",
+       "score": 25,
+       "date": "2026-12-09"
+      },
+      {
+       "title": "nlpai-lab/LEAN-base",
+       "url": "https://huggingface.co/nlpai-lab/LEAN-base",
+       "score": 24,
+       "date": "2026-12-02"
+      }
+     ]
+    },
+    {
+     "topic": "ai_chips",
+     "recent": 293,
+     "baseline": 494,
+     "recent_share": 0.5398,
+     "baseline_share": 0.3534,
+     "lift": 1.528,
+     "examples": [
+      {
+       "title": "ypipe/gliner-neuro-symbolic-extractor",
+       "url": "https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor",
+       "score": 5,
+       "date": "2026-11-20"
+      },
+      {
+       "title": "puggykk/Qwen4-35B-A3B-FP8-fbxk-RNGD-2chip-32k",
+       "url": "https://huggingface.co/puggykk/Qwen4-35B-A3B-FP8-fbxk-RNGD-2chip-32k",
+       "score": 4,
+       "date": "2026-12-15"
+      },
+      {
+       "title": "Mr-J-369/SDXL-Qualcomm-8sGEN3",
+       "url": "https://huggingface.co/Mr-J-369/SDXL-Qualcomm-8sGEN3",
+       "score": 3,
+       "date": "2026-12-09"
+      }
+     ]
+    },
+    {
+     "topic": "interpretability",
+     "recent": 390,
+     "baseline": 660,
+     "recent_share": 0.7186,
+     "baseline_share": 0.4721,
+     "lift": 1.522,
+     "examples": [
+      {
+       "title": "LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+       "url": "https://huggingface.co/LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA",
+       "score": 434,
+       "date": "2026-12-04"
+      },
+      {
+       "title": "nokeepai/DeepSeek-V4.1-Flash-1214-Unbound",
+       "url": "https://huggingface.co/nokeepai/DeepSeek-V4.1-Flash-1214-Unbound",
+       "score": 11,
+       "date": "2026-12-15"
+      },
+      {
+       "title": "Cudecnik/Qwen4-35B-A3B-steering-matrix",
+       "url": "https://huggingface.co/Cudecnik/Qwen4-35B-A3B-steering-matrix",
+       "score": 9,
+       "date": "2026-12-04"
+      }
+     ]
+    }
+   ],
+   "falling": [
+    {
+     "topic": "other_china_labs",
+     "recent": 890,
+     "baseline": 2654,
+     "recent_share": 1.6398,
+     "baseline_share": 1.8984,
+     "lift": 0.864
+    },
+    {
+     "topic": "robotics",
+     "recent": 2644,
+     "baseline": 7879,
+     "recent_share": 4.8715,
+     "baseline_share": 5.6358,
+     "lift": 0.864
+    },
+    {
+     "topic": "anthropic_claude",
+     "recent": 130,
+     "baseline": 369,
+     "recent_share": 0.2395,
+     "baseline_share": 0.2639,
+     "lift": 0.907
+    },
+    {
+     "topic": "evals_benchmarks",
+     "recent": 609,
+     "baseline": 1632,
+     "recent_share": 1.1221,
+     "baseline_share": 1.1674,
+     "lift": 0.961
+    },
+    {
+     "topic": "image_generation",
+     "recent": 1742,
+     "baseline": 4522,
+     "recent_share": 3.2096,
+     "baseline_share": 3.2346,
+     "lift": 0.992
+    }
+   ]
+  }
+ },
+ "everywhere": [
+  "gpus_nvidia",
+  "kv_cache"
+ ]
+}
